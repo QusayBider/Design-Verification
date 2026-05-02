@@ -1,0 +1,47 @@
+Command: /home/st15/Dv/Hw4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  1 09:33 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+[150] Generated: addr=a13c data_in=7d expected=7d
+[150] Generated: addr=9db5 data_in=fa expected=fa
+[150] Generated: addr=ccaa data_in=c4 expected=1c4
+[150] Generated: addr=4dce data_in=5 expected=5
+[150] Generated: addr=7ba2 data_in=f0 expected=f0
+[150] Generated: addr=4ec5 data_in=d7 expected=d7
+[150] Generated: addr=5ad9 data_in=4f expected=14f
+[150] Generated: addr=3bf2 data_in=a2 expected=1a2
+[150] Generated: addr=c4e1 data_in=97 expected=197
+[150] Generated: addr=371c data_in=df expected=1df
+[550] Collected data_out=7d
+[550] PASS: expected=7d actual=7d
+[950] Collected data_out=fa
+[950] PASS: expected=fa actual=fa
+[1350] Collected data_out=1c4
+[1350] PASS: expected=1c4 actual=1c4
+[1750] Collected data_out=5
+[1750] PASS: expected=5 actual=5
+[2150] Collected data_out=f0
+[2150] PASS: expected=f0 actual=f0
+[2550] Collected data_out=d7
+[2550] PASS: expected=d7 actual=d7
+[2950] Collected data_out=14f
+[2950] PASS: expected=14f actual=14f
+[3350] Collected data_out=1a2
+[3350] PASS: expected=1a2 actual=1a2
+[3750] Collected data_out=197
+[3750] PASS: expected=197 actual=197
+[4150] Collected data_out=1df
+[4150] PASS: expected=1df actual=1df
+[4150] Total Errors = 0
+$finish called from file "./verif/test.sv", line 108.
+$finish at simulation time                 4250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4250
+CPU Time:      0.370 seconds;       Data structure size:   0.0Mb
+Fri May  1 09:33:32 2026

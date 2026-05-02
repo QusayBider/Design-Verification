@@ -1,0 +1,1 @@
+tb_mem.uut.memory[0:65535]

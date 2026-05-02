@@ -1,0 +1,21 @@
+verdiSetActWin -dock widgetDock_<Decl._Tree>
+simSetSimulator "-vcssv" -exec "/home/st15/Dv/Hw3/simv" -args
+debImport "-dbdir" "/home/st15/Dv/Hw3/simv.daidir"
+debLoadSimResult /home/st15/Dv/Hw3/waves.fsdb
+wvCreateWindow
+verdiWindowResize -win $_Verdi_1 "2388" "199" "900" "700"
+srcSignalView -on
+verdiSetActWin -dock widgetDock_<Signal_List>
+srcSignalViewSelect "adder_tb.WIDTH"
+srcSignalViewSelect "adder_tb.clk"
+srcSignalViewSelect "adder_tb.clk" "adder_tb.reset"
+srcSignalViewSelect "adder_tb.clk" "adder_tb.reset" "adder_tb.in1\[7:0\]"
+srcSignalViewSelect "adder_tb.clk" "adder_tb.reset" "adder_tb.in1\[7:0\]" \
+           "adder_tb.in2\[7:0\]"
+srcSignalViewSelect "adder_tb.clk" "adder_tb.reset" "adder_tb.in1\[7:0\]" \
+           "adder_tb.in2\[7:0\]" "adder_tb.sum\[8:0\]"
+srcSignalViewAddSelectedToWave -win $_nTrace1 -clipboard
+wvDrop -win $_nWave2
+wvZoomIn -win $_nWave2
+verdiSetActWin -win $_nWave2
+debExit

@@ -1,0 +1,15 @@
+
+Xvnc TigerVNC 1.8.0 - built Feb  3 2023 11:00:12
+Copyright (C) 1999-2017 TigerVNC Team and many others (see README.txt)
+See http://www.tigervnc.org for information on TigerVNC.
+Underlying X server release 12004000, The X.Org Foundation
+
+
+Thu Mar 26 09:11:00 2026
+ vncext:      VNC extension running!
+ vncext:      Listening for VNC connections on all interface(s), port 6014
+ vncext:      created VNC server for screen 0
+(EE) Failed to open authorization file "/home/st15/.Xauthority": No such file or directory
+/home/st15/.vnc/xstartup: line 5: 41866 Trace/breakpoint trap   (core dumped) /etc/X11/xinit/xinitrc
+/home/st15/.vnc/xstartup: line 13: syntax error near unexpected token `fi'
+/home/st15/.vnc/xstartup: line 13: `fi'

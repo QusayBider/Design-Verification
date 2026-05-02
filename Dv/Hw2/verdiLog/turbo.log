@@ -1,0 +1,70 @@
+Command Line: /usr/synopsys/verdi/T-2022.06-SP2/platform/LINUXAMD64/bin/Novas -ssf waves.fsdb
+uname(Linux synopsys.stbzu.edu 3.10.0-1160.83.1.el7.x86_64 #1 SMP Mon Dec 19 10:44:06 UTC 2022 x86_64)
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG uut
+VERILOG data_in[7:0]
+-----
+second field= signal
+type= DS_STRING
+data_in[7:0]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG uut
+VERILOG data_out[7:0]
+-----
+second field= signal
+type= DS_STRING
+data_out[7:0]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG uut
+VERILOG memory[0:65535]
+-----
+second field= signal
+type= DS_STRING
+memory[0:65535]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG uut
+VERILOG memory[0:65535]
+-----
+second field= signal
+type= DS_STRING
+memory[0:65535]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG data_in[7:0]
+-----
+second field= signal
+type= DS_STRING
+data_in[7:0]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG data_out[7:0]
+-----
+second field= signal
+type= DS_STRING
+data_out[7:0]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG error_count[31:0]
+-----
+second field= signal
+type= DS_STRING
+error_count[31:0]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG error_count[31:0]
+-----
+second field= signal
+type= DS_STRING
+error_count[31:0]
+type= DS_SIGNAL element= 1 field= 2
+VERILOG tb_mem
+VERILOG addr[15:0]
+-----
+second field= signal
+type= DS_STRING
+addr[15:0]
+Signal SIGHUP is received. Shutting down...

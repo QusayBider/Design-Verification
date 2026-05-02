@@ -1,0 +1,6 @@
+{"vcs1":{"timestamp_begin":1777616904.458891801, "rt":0.23, "ut":0.11, "st":0.12}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777616903.961076224}
+{"VCS_COMP_START_TIME": 1777616903.961076224}
+{"VCS_COMP_END_TIME": 1777616904.774428288}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -debug_access+all -kdb -l compile.log -f flist.f"}
+{"vcs1": {"peak_mem": 489316}}

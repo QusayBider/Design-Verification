@@ -1,0 +1,3 @@
+Command Line: /usr/synopsys/verdi/T-2022.06-SP2/platform/LINUXAMD64/bin/fsdbreport /home/st15/Dv/Hw2/waves.fsdb -o /home/st15/Dv/Hw2/reportSignal.frpt -f /home/st15/Dv/Hw2/verdiLog/report_file.aa06803 -verilog -bt 0.0000000000000000s -et 195.0000000000000000s -log /home/st15/Dv/Hw2/verdiLog/report_log.ba06803
+uname(Linux synopsys.stbzu.edu 3.10.0-1160.83.1.el7.x86_64 #1 SMP Mon Dec 19 10:44:06 UTC 2022 x86_64)
+au time 0.189062 0.009205 0.040771 delta 114151424 114151424 total 260063232 260063232
